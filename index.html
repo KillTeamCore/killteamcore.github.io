@@ -515,10 +515,17 @@
     }
     .notice-update strong { color: var(--accent); font-weight: 800; }
     .notice-update-line { display: block; margin-top: 6px; padding-top: 6px; border-top: 1px dashed rgba(var(--gold-rgb),.22); }
-    .notice-btn {
-      width: 100%;
+    .notice-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
       margin-top: 22px;
-      padding: 13px 20px;
+    }
+    .notice-btn {
+      flex: 1;
+      max-width: 220px;
+      min-height: 44px;
+      padding: 10px 12px;
       border: 1px solid var(--accent);
       border-radius: 999px;
       background: var(--accent);
@@ -529,6 +536,11 @@
     }
     .notice-btn:hover { filter: brightness(1.07); }
     .notice-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+    .notice-btn-today {
+      background: transparent;
+      color: var(--text);
+      border-color: rgba(var(--gold-rgb),.38);
+    }
     dialog.notice[open] { animation: notice-in .24s ease-out both; }
     dialog.notice[open]::backdrop { animation: notice-fade .24s ease-out both; }
     @keyframes notice-in {
@@ -1575,8 +1587,11 @@
       <p class="eyebrow">Notice</p>
       <h2 id="siteNoticeTitle">Kill Team Core는 선조들과 대화 중입니다.</h2>
       <p class="notice-desc" id="siteNoticeDesc">정확하지 않은 내용이나 잘못된 내용도 있을 수 있습니다. 참고 바랍니다.</p>
-      <p class="notice-update" id="siteNoticeUpdate"><strong>지난 선조들과 대화</strong> : 10월 28일 변경점이 적용되었습니다.<span class="notice-update-line">코만도, 공허상흔 해적단, 포보스 타격대는 공식 번역을 받았습니다.</span></p>
-      <button type="button" class="notice-btn" id="siteNoticeClose">확인</button>
+      <p class="notice-update" id="siteNoticeUpdate"><strong>지난 선조들과 대화</strong> : 10월 28일 변경점이 적용되었습니다.<span class="notice-update-line">코만도, 공허상흔 해적단, 포보스 타격대는 공식 번역을 받았습니다.</span><span class="notice-update-line">모든 팩션 요원들은 요원 데이터 카드에 이미지가 추가되었습니다.</span></p>
+      <div class="notice-actions">
+        <button type="button" class="notice-btn" id="siteNoticeClose">확인</button>
+        <button type="button" class="notice-btn notice-btn-today" id="siteNoticeHideToday">오늘은 그만 보기</button>
+      </div>
     </div>
   </dialog>
 
@@ -1919,9 +1934,17 @@ ${getCardArt(item)}
     (function () {
       const notice = document.getElementById("siteNotice");
       const closeBtn = document.getElementById("siteNoticeClose");
+      const hideTodayBtn = document.getElementById("siteNoticeHideToday");
       if (!notice || !closeBtn) return;
 
       const nativeDialog = typeof notice.showModal === "function";
+      const hideUntilKey = "ktc.notice.hideUntil";
+      try {
+        if (Number(localStorage.getItem(hideUntilKey)) > Date.now()) return;
+        localStorage.removeItem(hideUntilKey);
+      } catch (_) {
+        // 저장소를 사용할 수 없어도 공지는 정상적으로 표시합니다.
+      }
 
       function openNotice() {
         if (nativeDialog) {
@@ -1943,6 +1966,16 @@ ${getCardArt(item)}
       }
 
       closeBtn.addEventListener("click", closeNotice);
+      if (hideTodayBtn) hideTodayBtn.addEventListener("click", () => {
+        const midnight = new Date();
+        midnight.setHours(24, 0, 0, 0);
+        try {
+          localStorage.setItem(hideUntilKey, String(midnight.getTime()));
+        } catch (_) {
+          // 저장이 차단된 환경에서도 현재 공지는 닫을 수 있습니다.
+        }
+        closeNotice();
+      });
       notice.addEventListener("click", event => {
         if (event.target === notice) closeNotice();
       });
