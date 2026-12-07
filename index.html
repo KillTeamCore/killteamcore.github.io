@@ -514,7 +514,14 @@
       word-break: keep-all;
     }
     .notice-update strong { color: var(--accent); font-weight: 800; }
-    .notice-update-line { display: block; margin-top: 6px; padding-top: 6px; border-top: 1px dashed rgba(var(--gold-rgb),.22); }
+    .notice-update p { margin: 0; }
+    .notice-update-list {
+      max-height: min(34vh, 22rem);
+      margin: 8px 0 0;
+      padding: 0 8px 0 20px;
+      overflow-y: auto;
+    }
+    .notice-update-list li + li { margin-top: 8px; }
     .notice-actions {
       display: flex;
       justify-content: center;
@@ -1587,7 +1594,27 @@
       <p class="eyebrow">Notice</p>
       <h2 id="siteNoticeTitle">Kill Team Core는 선조들과 대화 중입니다.</h2>
       <p class="notice-desc" id="siteNoticeDesc">정확하지 않은 내용이나 잘못된 내용도 있을 수 있습니다. 참고 바랍니다.</p>
-      <p class="notice-update" id="siteNoticeUpdate"><strong>지난 선조들과 대화</strong> : 10월 28일 변경점이 적용되었습니다.<span class="notice-update-line">코만도, 공허상흔 해적단, 포보스 타격대는 공식 번역을 받았습니다.</span><span class="notice-update-line">모든 팩션 요원들은 요원 데이터 카드에 이미지가 추가되었습니다.</span></p>
+      <div class="notice-update">
+        <p id="siteNoticeUpdate">11월 에라타가 적용되었습니다. 적용된 팩션은 다음과 같습니다.</p>
+        <ul class="notice-update-list" tabindex="0" aria-label="팩션별 변경 사항">
+          <li><strong>살육의 날개</strong> — 점프팩으로 돌격 중 추진하면 이동 상한은 7″입니다.</li>
+          <li><strong>히에로텍 회합</strong> — 기계술사의 카놉텍 수리 회복량이 최대 2D3에서 D3+3으로 바뀌었습니다.</li>
+          <li><strong>제국 해군 돌파조</strong> — 시스템 오버라이드 장치로 전환점당 한 번 돌파 또는 해치 조작에 드는 AP를 1 줄입니다.</li>
+          <li><strong>멘드레이크</strong> — 영혼격을 적용할 때 APL 수치가 없는 요원은 APL 4로 간주합니다.</li>
+          <li><strong>늑대 척후</strong> — 8월 에라타를 반영했습니다. 폭풍 효과와 아스타르테스의 대응 중 명령 변경에는 폭풍 속에 완전히 들어가야 합니다. 근원의 폭풍 범위는 플레이어의 마커로부터 수평 6″입니다. 혹독한 전사에는 ‘그 절차 중’을 추가했고, 룬 단조는 5~6이 나온 주사위가 하나 이상이면 1CP를 얻습니다.</li>
+          <li><strong>헤른킨 예이기르</strong> — 은밀한 교전은 사격 대상의 시점에서 아군 사수가 엄폐 상태라면 무기에 집요를 부여합니다. 이미 집요를 보유했다면 균형을 추가로 부여합니다.</li>
+          <li><strong>이단심문관 심복요원</strong> — 이단심문소 고서로 낮추는 적 무기의 공격 수치는 최소 2입니다. 절대적 권위는 상대가 전략 플로이를 사용했다면 1CP를 추가로 소모합니다.</li>
+          <li><strong>선도 요원</strong> — 마커라이트 토큰 5개의 추가 규칙은 사격 대상이 8″ 내에 있을 때 색적을 부여합니다.</li>
+          <li><strong>엑소다이트 용의 달인</strong> — 뜀뛰기를 사용한 요원은 이동 상한의 4″를 이동한 것으로 취급하며, 속도 3-를 보유합니다.</li>
+          <li><strong>데스워치</strong> — 세열 대포(집중탄)에 파쇄가 추가됐습니다. 외계종을 감내치 말지어다는 제국 키워드가 없는 적에게 사용할 수 있으며, 대상이 카오스면 집요, 카오스 키워드도 없다면 혹독을 부여합니다.</li>
+          <li><strong>셀레스티안 항마단</strong> — 신성 성물로 무시할 수 있는 공격 주사위는 전환점당 최대 1개, 전투당 최대 2개입니다.</li>
+          <li><strong>카오스 사교도</strong> — 병마의 오라는 아군 이형체 또는 격통체의 장악 범위 내에 있는 적에게 적용됩니다. 파멸의 소용돌이는 마커를 놓을 때와 매 전략 페이즈의 준비 단계에 마커의 장악 범위 내에 있는 적마다 피해 1을 가합니다.</li>
+          <li><strong>워프주술회</strong> — 아스타르테스로 주술사가 대응 중 추가 1AP 행동을 무상으로 수행할 수 있습니다. 두 행동은 서로 달라야 하며 같은 대응 중에 근접전과 사격을 모두 수행할 수 없습니다. 워프의 메아리는 대응할 때마다 먼저 명령을 변경할 수 있고, 대응 중 주술 두루마리로 이 가호를 선택하면 즉시 명령을 변경할 수 있습니다.</li>
+          <li><strong>무리 형제단</strong> — 선도자의 영적 지도자에서 관통 무기 규칙을 무시하는 효과를 삭제했습니다.</li>
+          <li><strong>엘루시디아의 성간활보자</strong> — 소유권 주장의 주사위 보너스에서 사략선 지원 자산 무기로 하는 사격을 제외합니다.</li>
+          <li><strong>래틀링</strong> — 사격 후 은신을 고지에서 사격할 때 사용할 수 있습니다. 장악 범위와 시야를 판정할 때 2″보다 낮은 난간을 무시할 수 있습니다.</li>
+        </ul>
+      </div>
       <div class="notice-actions">
         <button type="button" class="notice-btn" id="siteNoticeClose">확인</button>
         <button type="button" class="notice-btn notice-btn-today" id="siteNoticeHideToday">오늘은 그만 보기</button>
