@@ -522,6 +522,7 @@
       overflow-y: auto;
     }
     .notice-update-list li + li { margin-top: 8px; }
+    .notice-update-list:first-child { margin-top: 0; }
     .notice-actions {
       display: flex;
       justify-content: center;
@@ -764,15 +765,15 @@
       
         <article class="card">
           <a href="factions/death-korps/"
-             aria-label="데스 코어 상세 페이지"
+             aria-label="죽음군단 상세 페이지"
              >
 
             <div class="art batch-faction-card-art">
-              <img class="batch-faction-card-emblem" src="assets/deathkorps-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="데스 코어 아이콘" />
+              <img class="batch-faction-card-emblem" src="assets/deathkorps-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="죽음군단 아이콘" />
             </div>
             <div class="card-body">
               <span class="badge">제국</span>
-              <h3>데스 코어</h3>
+              <h3>죽음군단</h3>
               <div class="name-en">Death Korps</div>
               <div class="card-link">
                 <span>상세 보기</span>
@@ -1444,15 +1445,15 @@
       
         <article class="card">
           <a href="factions/elucidian-starstriders/"
-             aria-label="엘루시디아의 성간활보자 상세 페이지"
+             aria-label="엘루시아의 성간활보자 상세 페이지"
              >
 
             <div class="art batch-faction-card-art">
-              <img class="batch-faction-card-emblem" src="assets/elucidianstarstriders-emblem.png" loading="lazy" decoding="async" alt="엘루시디아의 성간활보자 아이콘" />
+              <img class="batch-faction-card-emblem" src="assets/elucidianstarstriders-emblem.png" loading="lazy" decoding="async" alt="엘루시아의 성간활보자 아이콘" />
             </div>
             <div class="card-body">
               <span class="badge">제국</span>
-              <h3>엘루시디아의 성간활보자</h3>
+              <h3>엘루시아의 성간활보자</h3>
               <div class="name-en">Elucidian Starstriders</div>
               <div class="card-link">
                 <span>상세 보기</span>
@@ -1581,6 +1582,46 @@
             </div>
           </a>
         </article>
+      
+        <article class="card">
+          <a href="factions/legion-of-the-damned/"
+             aria-label="망자의 군단 상세 페이지"
+             >
+
+            <div class="art batch-faction-card-art">
+              <img class="batch-faction-card-emblem" src="assets/legionofthedamned-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="망자의 군단 아이콘" />
+            </div>
+            <div class="card-body">
+              <span class="badge">제국</span>
+              <h3>망자의 군단</h3>
+              <div class="name-en">Legion of the Damned</div>
+              <div class="card-link">
+                <span>상세 보기</span>
+                <span>→</span>
+              </div>
+            </div>
+          </a>
+        </article>
+      
+        <article class="card">
+          <a href="factions/nobz-mob/"
+             aria-label="놉즈 몹 상세 페이지"
+             >
+
+            <div class="art batch-faction-card-art">
+              <img class="batch-faction-card-emblem" src="assets/nobzmob-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="놉즈 몹 아이콘" />
+            </div>
+            <div class="card-body">
+              <span class="badge">제노</span>
+              <h3>놉즈 몹</h3>
+              <div class="name-en">Nobz Mob</div>
+              <div class="card-link">
+                <span>상세 보기</span>
+                <span>→</span>
+              </div>
+            </div>
+          </a>
+        </article>
       </section>
   </main>
 
@@ -1595,24 +1636,9 @@
       <h2 id="siteNoticeTitle">Kill Team Core는 선조들과 대화 중입니다.</h2>
       <p class="notice-desc" id="siteNoticeDesc">정확하지 않은 내용이나 잘못된 내용도 있을 수 있습니다. 참고 바랍니다.</p>
       <div class="notice-update">
-        <p id="siteNoticeUpdate">11월 에라타가 적용되었습니다. 적용된 팩션은 다음과 같습니다.</p>
-        <ul class="notice-update-list" tabindex="0" aria-label="팩션별 변경 사항">
-          <li><strong>살육의 날개</strong> — 점프팩으로 돌격 중 추진하면 이동 상한은 7″입니다.</li>
-          <li><strong>히에로텍 회합</strong> — 기계술사의 카놉텍 수리 회복량이 최대 2D3에서 D3+3으로 바뀌었습니다.</li>
-          <li><strong>제국 해군 돌파조</strong> — 시스템 오버라이드 장치로 전환점당 한 번 돌파 또는 해치 조작에 드는 AP를 1 줄입니다.</li>
-          <li><strong>멘드레이크</strong> — 영혼격을 적용할 때 APL 수치가 없는 요원은 APL 4로 간주합니다.</li>
-          <li><strong>늑대 척후</strong> — 8월 에라타를 반영했습니다. 폭풍 효과와 아스타르테스의 대응 중 명령 변경에는 폭풍 속에 완전히 들어가야 합니다. 근원의 폭풍 범위는 플레이어의 마커로부터 수평 6″입니다. 혹독한 전사에는 ‘그 절차 중’을 추가했고, 룬 단조는 5~6이 나온 주사위가 하나 이상이면 1CP를 얻습니다.</li>
-          <li><strong>헤른킨 예이기르</strong> — 은밀한 교전은 사격 대상의 시점에서 아군 사수가 엄폐 상태라면 무기에 집요를 부여합니다. 이미 집요를 보유했다면 균형을 추가로 부여합니다.</li>
-          <li><strong>이단심문관 심복요원</strong> — 이단심문소 고서로 낮추는 적 무기의 공격 수치는 최소 2입니다. 절대적 권위는 상대가 전략 플로이를 사용했다면 1CP를 추가로 소모합니다.</li>
-          <li><strong>선도 요원</strong> — 마커라이트 토큰 5개의 추가 규칙은 사격 대상이 8″ 내에 있을 때 색적을 부여합니다.</li>
-          <li><strong>엑소다이트 용의 달인</strong> — 뜀뛰기를 사용한 요원은 이동 상한의 4″를 이동한 것으로 취급하며, 속도 3-를 보유합니다.</li>
-          <li><strong>데스워치</strong> — 세열 대포(집중탄)에 파쇄가 추가됐습니다. 외계종을 감내치 말지어다는 제국 키워드가 없는 적에게 사용할 수 있으며, 대상이 카오스면 집요, 카오스 키워드도 없다면 혹독을 부여합니다.</li>
-          <li><strong>셀레스티안 항마단</strong> — 신성 성물로 무시할 수 있는 공격 주사위는 전환점당 최대 1개, 전투당 최대 2개입니다.</li>
-          <li><strong>카오스 사교도</strong> — 병마의 오라는 아군 이형체 또는 격통체의 장악 범위 내에 있는 적에게 적용됩니다. 파멸의 소용돌이는 마커를 놓을 때와 매 전략 페이즈의 준비 단계에 마커의 장악 범위 내에 있는 적마다 피해 1을 가합니다.</li>
-          <li><strong>워프주술회</strong> — 아스타르테스로 주술사가 대응 중 추가 1AP 행동을 무상으로 수행할 수 있습니다. 두 행동은 서로 달라야 하며 같은 대응 중에 근접전과 사격을 모두 수행할 수 없습니다. 워프의 메아리는 대응할 때마다 먼저 명령을 변경할 수 있고, 대응 중 주술 두루마리로 이 가호를 선택하면 즉시 명령을 변경할 수 있습니다.</li>
-          <li><strong>무리 형제단</strong> — 선도자의 영적 지도자에서 관통 무기 규칙을 무시하는 효과를 삭제했습니다.</li>
-          <li><strong>엘루시디아의 성간활보자</strong> — 소유권 주장의 주사위 보너스에서 사략선 지원 자산 무기로 하는 사격을 제외합니다.</li>
-          <li><strong>래틀링</strong> — 사격 후 은신을 고지에서 사격할 때 사용할 수 있습니다. 장악 범위와 시야를 판정할 때 2″보다 낮은 난간을 무시할 수 있습니다.</li>
+        <ul class="notice-update-list" id="siteNoticeUpdate" tabindex="0" aria-label="새 소식">
+          <li><strong>놉즈 몹</strong>과 <strong>망자의 군단</strong>이 킬팀에 합류했습니다.</li>
+          <li><strong>죽음군단(크리그)</strong>과 <strong>군단병</strong>, <strong>엘루시아의 성간활보자</strong>가 공식 한글 번역을 받았습니다.</li>
         </ul>
       </div>
       <div class="notice-actions">
@@ -1623,7 +1649,7 @@
   </dialog>
 
   <script>
-    const factions = [{"name":"죽음의 천사","nameEn":"Angels of Death","group":"제국","slug":"angels-of-death","localHref":"factions/angels-of-death/","assetSlug":"angelofdeath"},{"name":"전투계통","nameEn":"Battleclade","group":"제국","slug":"battleclade","localHref":"factions/battleclade/","assetSlug":"battleclade"},{"name":"케인의 칼날","nameEn":"Blades of Khaine","group":"제노","slug":"blades-of-khaine","localHref":"factions/blades-of-khaine/","assetSlug":"bladesofkhaine"},{"name":"무리 형제단","nameEn":"Brood Brothers","group":"제노","slug":"brood-brothers","localHref":"factions/brood-brothers/","assetSlug":"broodbrothers"},{"name":"카놉텍 회합","nameEn":"Canoptek Circle","group":"제노","slug":"canoptek-circle","localHref":"factions/canoptek-circle/","assetSlug":"canoptekcircle"},{"name":"셀레스티안 항마단","nameEn":"Celestian Insidiants","group":"제국","slug":"celestian-insidiants","localHref":"factions/celestian-insidiants/","assetSlug":"celestianinsidants"},{"name":"카오스 사교도","nameEn":"Chaos Cult","group":"카오스","slug":"chaos-cult","localHref":"factions/chaos-cult/","assetSlug":"chaoscult"},{"name":"데스 코어","nameEn":"Death Korps","group":"제국","slug":"death-korps","localHref":"factions/death-korps/","assetSlug":"deathkorps"},{"name":"데스워치","nameEn":"Deathwatch","group":"제국","slug":"deathwatch","localHref":"factions/deathwatch/","assetSlug":"deathwatch"},{"name":"집행 분대","nameEn":"Exaction Squad","group":"제국","slug":"exaction-squad","localHref":"factions/exaction-squad/","assetSlug":"exactionsquad"},{"name":"엑소다이트 용의 달인","nameEn":"Exodite Dragon Masters","group":"제노","slug":"exodite-dragon-masters","localHref":"factions/exodite-dragon-masters/","assetSlug":"exoditedragonmaster"},{"name":"먼길밟이 혈족단","nameEn":"Farstalker Kinband","group":"제노","slug":"farstalker-kinband","localHref":"factions/farstalker-kinband/","assetSlug":"farstalkerkinband"},{"name":"펠고어 약탈자","nameEn":"Fellgor Ravagers","group":"카오스","slug":"fellgor-ravagers","localHref":"factions/fellgor-ravagers/","assetSlug":"fellgorravagers"},{"name":"유혈광","nameEn":"Goremongers","group":"카오스","slug":"goremongers","localHref":"factions/goremongers/","assetSlug":"goremongers"},{"name":"집정관의 손","nameEn":"Hand of the Archon","group":"제노","slug":"hand-of-the-archon","localHref":"factions/hand-of-the-archon/","assetSlug":"handofthearchon"},{"name":"하스킨 인양단","nameEn":"Hearthkyn Salvagers","group":"제노","slug":"hearthkyn-salvagers","localHref":"factions/hearthkyn-salvagers/","assetSlug":"hearthkynsalvagers"},{"name":"헤른킨 예이기르","nameEn":"Hernkyn Yaegirs","group":"제노","slug":"hernkyn-yaegirs","localHref":"factions/hernkyn-yaegirs/","assetSlug":"hemkynyaegirs"},{"name":"히에로텍 회합","nameEn":"Hierotek Circle","group":"제노","slug":"hierotek-circle","localHref":"factions/hierotek-circle/","assetSlug":"hierotekcircle"},{"name":"사냥 계통","nameEn":"Hunter Clade","group":"제국","slug":"hunter-clade","localHref":"factions/hunter-clade/","assetSlug":"hunterclade"},{"name":"제국 해군 돌파조","nameEn":"Imperial Navy Breachers","group":"제국","slug":"imperial-navy-breachers","localHref":"factions/imperial-navy-breachers/","assetSlug":"imperialnavybreachers"},{"name":"이단심문관 심복요원","nameEn":"Inquisitorial Agents","group":"제국","slug":"inquisitorial-agents","localHref":"factions/inquisitorial-agents/","assetSlug":"inquisitorialagents"},{"name":"카스르킨","nameEn":"Kasrkin","group":"제국","slug":"kasrkin","localHref":"factions/kasrkin/","assetSlug":"kasrkin"},{"name":"코만도스","nameEn":"Kommandos","group":"제노","slug":"kommandos","localHref":"factions/kommandos/","assetSlug":"kommandos"},{"name":"군단병","nameEn":"Legionaries","group":"카오스","slug":"legionaries","localHref":"factions/legionaries/","assetSlug":"legionaries"},{"name":"맨드레이크","nameEn":"Mandrakes","group":"제노","slug":"mandrakes","localHref":"factions/mandrakes/","assetSlug":"mandrakes"},{"name":"살육날개","nameEn":"Murderwing","group":"카오스","slug":"murderwing","localHref":"factions/murderwing/","assetSlug":"murderwing"},{"name":"천벌갈퀴","nameEn":"Nemesis Claw","group":"카오스","slug":"nemesis-claw","localHref":"factions/nemesis-claw/","assetSlug":"nemesisclaw"},{"name":"수습 수녀단","nameEn":"Novitiates","group":"제국","slug":"novitiates","localHref":"factions/novitiates/","assetSlug":"novitiates"},{"name":"선도 요원","nameEn":"Pathfinders","group":"제노","slug":"pathfinders","localHref":"factions/pathfinders/","assetSlug":"pathfinders"},{"name":"포보스 타격반","nameEn":"Phobos Strike Team","group":"제국","slug":"phobos-strike-team","localHref":"factions/phobos-strike-team/","assetSlug":"phobosstriketeam"},{"name":"플레이그 마린","nameEn":"Plague Marines","group":"카오스","slug":"plague-marines","localHref":"factions/plague-marines/","assetSlug":"plaguemarines"},{"name":"래틀링","nameEn":"Ratlings","group":"제국","slug":"ratlings","localHref":"factions/ratlings/","assetSlug":"ratlings"},{"name":"래버너","nameEn":"Raveners","group":"제노","slug":"raveners","localHref":"factions/raveners/","assetSlug":"raveners"},{"name":"정화사역단","nameEn":"Sanctifiers","group":"제국","slug":"sanctifiers","localHref":"factions/sanctifiers/","assetSlug":"sanctifiers"},{"name":"스카웃 분대","nameEn":"Scout Squad","group":"제국","slug":"scout-squad","localHref":"factions/scout-squad/","assetSlug":"scoutsquad"},{"name":"유령 분대","nameEn":"Spectre Squad","group":"제국","slug":"spectre-squad","localHref":"factions/spectre-squad/","assetSlug":"spectresquad"},{"name":"템페스투스 아퀼론","nameEn":"Tempestus Aquilons","group":"제국","slug":"tempestus-aquilons","localHref":"factions/tempestus-aquilons/","assetSlug":"tempestusaquilons"},{"name":"베스피드 독침날개","nameEn":"Vespid Stingwings","group":"제노","slug":"vespid-stingwings","localHref":"factions/vespid-stingwings/","assetSlug":"vespidstingwings"},{"name":"늑대 척후","nameEn":"Wolf Scouts","group":"제국","slug":"wolf-scouts","localHref":"factions/wolf-scouts/","assetSlug":"wolfscout"},{"name":"레카 크루","nameEn":"Wrecka Krew","group":"제노","slug":"wrecka-krew","localHref":"factions/wrecka-krew/","assetSlug":"wreckakrew"},{"name":"XV26 스텔스 배틀슈트","nameEn":"XV26 Stealth Battlesuits","group":"제노","slug":"xv26-stealth-battlesuits","localHref":"factions/xv26-stealth-battlesuits/","assetSlug":"xv26stealthbattlesuits"},{"name":"엘루시디아의 성간활보자","nameEn":"Elucidian Starstriders","group":"제국","slug":"elucidian-starstriders","localHref":"factions/elucidian-starstriders/","assetSlug":"elucidianstarstriders"},{"name":"겔러폭스 감염자","nameEn":"Gellerpox Infected","group":"카오스","slug":"gellerpox-infected","localHref":"factions/gellerpox-infected/","assetSlug":"gellerpoxinfected"},{"name":"공허춤꾼 극단","nameEn":"Void-Dancer Troupe","group":"제노","slug":"void-dancer-troupe","localHref":"factions/void-dancer-troupe/","assetSlug":"voiddancertroupe"},{"name":"워프주술회","nameEn":"Warpcoven","group":"카오스","slug":"warpcoven","localHref":"factions/warpcoven/","assetSlug":"warpcoven"},{"name":"피칠갑","nameEn":"Blooded","group":"카오스","slug":"blooded","localHref":"factions/blooded/","assetSlug":"blooded"},{"name":"공허상흔 해적단","nameEn":"Corsair Voidscarred","group":"제노","slug":"corsair-voidscarred","localHref":"factions/corsair-voidscarred/","assetSlug":"corsairvoidscarred"},{"name":"이무기 칼날","nameEn":"Wyrmblade","group":"제노","slug":"wyrmblade","localHref":"factions/wyrmblade/","assetSlug":"wyrmblade"}];
+    const factions = [{"name":"죽음의 천사","nameEn":"Angels of Death","group":"제국","slug":"angels-of-death","localHref":"factions/angels-of-death/","assetSlug":"angelofdeath"},{"name":"전투계통","nameEn":"Battleclade","group":"제국","slug":"battleclade","localHref":"factions/battleclade/","assetSlug":"battleclade"},{"name":"케인의 칼날","nameEn":"Blades of Khaine","group":"제노","slug":"blades-of-khaine","localHref":"factions/blades-of-khaine/","assetSlug":"bladesofkhaine"},{"name":"무리 형제단","nameEn":"Brood Brothers","group":"제노","slug":"brood-brothers","localHref":"factions/brood-brothers/","assetSlug":"broodbrothers"},{"name":"카놉텍 회합","nameEn":"Canoptek Circle","group":"제노","slug":"canoptek-circle","localHref":"factions/canoptek-circle/","assetSlug":"canoptekcircle"},{"name":"셀레스티안 항마단","nameEn":"Celestian Insidiants","group":"제국","slug":"celestian-insidiants","localHref":"factions/celestian-insidiants/","assetSlug":"celestianinsidants"},{"name":"카오스 사교도","nameEn":"Chaos Cult","group":"카오스","slug":"chaos-cult","localHref":"factions/chaos-cult/","assetSlug":"chaoscult"},{"name":"죽음군단","nameEn":"Death Korps","group":"제국","slug":"death-korps","localHref":"factions/death-korps/","assetSlug":"deathkorps"},{"name":"데스워치","nameEn":"Deathwatch","group":"제국","slug":"deathwatch","localHref":"factions/deathwatch/","assetSlug":"deathwatch"},{"name":"집행 분대","nameEn":"Exaction Squad","group":"제국","slug":"exaction-squad","localHref":"factions/exaction-squad/","assetSlug":"exactionsquad"},{"name":"엑소다이트 용의 달인","nameEn":"Exodite Dragon Masters","group":"제노","slug":"exodite-dragon-masters","localHref":"factions/exodite-dragon-masters/","assetSlug":"exoditedragonmaster"},{"name":"먼길밟이 혈족단","nameEn":"Farstalker Kinband","group":"제노","slug":"farstalker-kinband","localHref":"factions/farstalker-kinband/","assetSlug":"farstalkerkinband"},{"name":"펠고어 약탈자","nameEn":"Fellgor Ravagers","group":"카오스","slug":"fellgor-ravagers","localHref":"factions/fellgor-ravagers/","assetSlug":"fellgorravagers"},{"name":"유혈광","nameEn":"Goremongers","group":"카오스","slug":"goremongers","localHref":"factions/goremongers/","assetSlug":"goremongers"},{"name":"집정관의 손","nameEn":"Hand of the Archon","group":"제노","slug":"hand-of-the-archon","localHref":"factions/hand-of-the-archon/","assetSlug":"handofthearchon"},{"name":"하스킨 인양단","nameEn":"Hearthkyn Salvagers","group":"제노","slug":"hearthkyn-salvagers","localHref":"factions/hearthkyn-salvagers/","assetSlug":"hearthkynsalvagers"},{"name":"헤른킨 예이기르","nameEn":"Hernkyn Yaegirs","group":"제노","slug":"hernkyn-yaegirs","localHref":"factions/hernkyn-yaegirs/","assetSlug":"hemkynyaegirs"},{"name":"히에로텍 회합","nameEn":"Hierotek Circle","group":"제노","slug":"hierotek-circle","localHref":"factions/hierotek-circle/","assetSlug":"hierotekcircle"},{"name":"사냥 계통","nameEn":"Hunter Clade","group":"제국","slug":"hunter-clade","localHref":"factions/hunter-clade/","assetSlug":"hunterclade"},{"name":"제국 해군 돌파조","nameEn":"Imperial Navy Breachers","group":"제국","slug":"imperial-navy-breachers","localHref":"factions/imperial-navy-breachers/","assetSlug":"imperialnavybreachers"},{"name":"이단심문관 심복요원","nameEn":"Inquisitorial Agents","group":"제국","slug":"inquisitorial-agents","localHref":"factions/inquisitorial-agents/","assetSlug":"inquisitorialagents"},{"name":"카스르킨","nameEn":"Kasrkin","group":"제국","slug":"kasrkin","localHref":"factions/kasrkin/","assetSlug":"kasrkin"},{"name":"코만도스","nameEn":"Kommandos","group":"제노","slug":"kommandos","localHref":"factions/kommandos/","assetSlug":"kommandos"},{"name":"군단병","nameEn":"Legionaries","group":"카오스","slug":"legionaries","localHref":"factions/legionaries/","assetSlug":"legionaries"},{"name":"맨드레이크","nameEn":"Mandrakes","group":"제노","slug":"mandrakes","localHref":"factions/mandrakes/","assetSlug":"mandrakes"},{"name":"살육날개","nameEn":"Murderwing","group":"카오스","slug":"murderwing","localHref":"factions/murderwing/","assetSlug":"murderwing"},{"name":"천벌갈퀴","nameEn":"Nemesis Claw","group":"카오스","slug":"nemesis-claw","localHref":"factions/nemesis-claw/","assetSlug":"nemesisclaw"},{"name":"수습 수녀단","nameEn":"Novitiates","group":"제국","slug":"novitiates","localHref":"factions/novitiates/","assetSlug":"novitiates"},{"name":"선도 요원","nameEn":"Pathfinders","group":"제노","slug":"pathfinders","localHref":"factions/pathfinders/","assetSlug":"pathfinders"},{"name":"포보스 타격반","nameEn":"Phobos Strike Team","group":"제국","slug":"phobos-strike-team","localHref":"factions/phobos-strike-team/","assetSlug":"phobosstriketeam"},{"name":"플레이그 마린","nameEn":"Plague Marines","group":"카오스","slug":"plague-marines","localHref":"factions/plague-marines/","assetSlug":"plaguemarines"},{"name":"래틀링","nameEn":"Ratlings","group":"제국","slug":"ratlings","localHref":"factions/ratlings/","assetSlug":"ratlings"},{"name":"래버너","nameEn":"Raveners","group":"제노","slug":"raveners","localHref":"factions/raveners/","assetSlug":"raveners"},{"name":"정화사역단","nameEn":"Sanctifiers","group":"제국","slug":"sanctifiers","localHref":"factions/sanctifiers/","assetSlug":"sanctifiers"},{"name":"스카웃 분대","nameEn":"Scout Squad","group":"제국","slug":"scout-squad","localHref":"factions/scout-squad/","assetSlug":"scoutsquad"},{"name":"유령 분대","nameEn":"Spectre Squad","group":"제국","slug":"spectre-squad","localHref":"factions/spectre-squad/","assetSlug":"spectresquad"},{"name":"템페스투스 아퀼론","nameEn":"Tempestus Aquilons","group":"제국","slug":"tempestus-aquilons","localHref":"factions/tempestus-aquilons/","assetSlug":"tempestusaquilons"},{"name":"베스피드 독침날개","nameEn":"Vespid Stingwings","group":"제노","slug":"vespid-stingwings","localHref":"factions/vespid-stingwings/","assetSlug":"vespidstingwings"},{"name":"늑대 척후","nameEn":"Wolf Scouts","group":"제국","slug":"wolf-scouts","localHref":"factions/wolf-scouts/","assetSlug":"wolfscout"},{"name":"레카 크루","nameEn":"Wrecka Krew","group":"제노","slug":"wrecka-krew","localHref":"factions/wrecka-krew/","assetSlug":"wreckakrew"},{"name":"XV26 스텔스 배틀슈트","nameEn":"XV26 Stealth Battlesuits","group":"제노","slug":"xv26-stealth-battlesuits","localHref":"factions/xv26-stealth-battlesuits/","assetSlug":"xv26stealthbattlesuits"},{"name":"엘루시아의 성간활보자","nameEn":"Elucidian Starstriders","group":"제국","slug":"elucidian-starstriders","localHref":"factions/elucidian-starstriders/","assetSlug":"elucidianstarstriders"},{"name":"겔러폭스 감염자","nameEn":"Gellerpox Infected","group":"카오스","slug":"gellerpox-infected","localHref":"factions/gellerpox-infected/","assetSlug":"gellerpoxinfected"},{"name":"공허춤꾼 극단","nameEn":"Void-Dancer Troupe","group":"제노","slug":"void-dancer-troupe","localHref":"factions/void-dancer-troupe/","assetSlug":"voiddancertroupe"},{"name":"워프주술회","nameEn":"Warpcoven","group":"카오스","slug":"warpcoven","localHref":"factions/warpcoven/","assetSlug":"warpcoven"},{"name":"피칠갑","nameEn":"Blooded","group":"카오스","slug":"blooded","localHref":"factions/blooded/","assetSlug":"blooded"},{"name":"공허상흔 해적단","nameEn":"Corsair Voidscarred","group":"제노","slug":"corsair-voidscarred","localHref":"factions/corsair-voidscarred/","assetSlug":"corsairvoidscarred"},{"name":"이무기 칼날","nameEn":"Wyrmblade","group":"제노","slug":"wyrmblade","localHref":"factions/wyrmblade/","assetSlug":"wyrmblade"},{"name":"망자의 군단","nameEn":"Legion of the Damned","group":"제국","slug":"legion-of-the-damned","localHref":"factions/legion-of-the-damned/","assetSlug":"legionofthedamned"},{"name":"놉즈 몹","nameEn":"Nobz Mob","group":"제노","slug":"nobz-mob","localHref":"factions/nobz-mob/","assetSlug":"nobzmob"}];
     const selectedGroups = new Set();
 
     const grid = document.getElementById("grid");
@@ -1846,7 +1872,7 @@
       if (item.slug === "deathkorps") {
         return `
             <div class="art batch-faction-card-art">
-              <img class="batch-faction-card-emblem" src="assets/deathkorps-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="데스 코어 아이콘" />
+              <img class="batch-faction-card-emblem" src="assets/deathkorps-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="죽음군단 아이콘" />
             </div>`;
       }
       if (item.slug === "hunterclade") {
@@ -1865,6 +1891,18 @@
         return `
             <div class="art batch-faction-card-art">
               <img class="batch-faction-card-emblem" src="assets/kommandos-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="코만도스 아이콘" />
+            </div>`;
+      }
+      if (item.slug === "legionofthedamned") {
+        return `
+            <div class="art batch-faction-card-art">
+              <img class="batch-faction-card-emblem" src="assets/legionofthedamned-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="망자의 군단 아이콘" />
+            </div>`;
+      }
+      if (item.slug === "nobzmob") {
+        return `
+            <div class="art batch-faction-card-art">
+              <img class="batch-faction-card-emblem" src="assets/nobzmob-emblem.png" width="482" height="452" loading="lazy" decoding="async" alt="놉즈 몹 아이콘" />
             </div>`;
       }
       if (item.slug === "phobosstriketeam") {

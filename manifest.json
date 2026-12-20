@@ -3,7 +3,7 @@
   "version": "factions-url-migration-v1",
   "updated": "2026-10-06",
   "main": "index.html",
-  "completed_count": 48,
+  "completed_count": 50,
   "pending_count": 0,
   "completed": [
     {
@@ -84,7 +84,7 @@
       "url": "https://killteamcore.github.io/factions/chaos-cult/"
     },
     {
-      "name": "데스 코어",
+      "name": "죽음군단",
       "nameEn": "Death Korps",
       "group": "제국",
       "slug": "death-korps",
@@ -458,7 +458,7 @@
       "url": "https://killteamcore.github.io/factions/xv26-stealth-battlesuits/"
     },
     {
-      "name": "엘루시디아의 성간활보자",
+      "name": "엘루시아의 성간활보자",
       "nameEn": "Elucidian Starstriders",
       "group": "제국",
       "slug": "elucidian-starstriders",
@@ -533,6 +533,26 @@
       "path": "factions/wyrmblade/index.html",
       "oldSlug": "wyrmblade",
       "url": "https://killteamcore.github.io/factions/wyrmblade/"
+    },
+    {
+      "name": "망자의 군단",
+      "nameEn": "Legion of the Damned",
+      "group": "제국",
+      "slug": "legion-of-the-damned",
+      "localHref": "factions/legion-of-the-damned/",
+      "assetSlug": "legionofthedamned",
+      "path": "factions/legion-of-the-damned/index.html",
+      "url": "https://killteamcore.github.io/factions/legion-of-the-damned/"
+    },
+    {
+      "name": "놉즈 몹",
+      "nameEn": "Nobz Mob",
+      "group": "제노",
+      "slug": "nobz-mob",
+      "localHref": "factions/nobz-mob/",
+      "assetSlug": "nobzmob",
+      "path": "factions/nobz-mob/index.html",
+      "url": "https://killteamcore.github.io/factions/nobz-mob/"
     }
   ],
   "shared_assets": [
